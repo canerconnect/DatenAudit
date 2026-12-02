@@ -1,4 +1,6 @@
-# Produktdaten und Protokollauswertung
+# DatenAudit
+
+Produktdaten prüfen und Anmeldeprotokolle auswerten.
 
 Zwei kleine, lokal ausführbare Lernprojekte für Anwendungsentwicklung. Beide verarbeiten ausschließlich mitgelieferte, frei erfundene Beispieldaten und benötigen nur die jeweilige Standardbibliothek.
 
@@ -22,7 +24,7 @@ Der erste Aufruf meldet zwei fehlerhafte Datensätze unter vier Artikeln und set
 
 ## Woran sich die Ergebnisse prüfen lassen
 
-Neun Python-Tests und sieben Java-Prüffälle decken unter anderem doppelte Artikelnummern, ungültige Preise und den UTC-Tageswechsel ab. Nach jeder Änderung auf `main` führt GitHub Actions beide Testsuiten aus. Die einzelnen Prüfschritte und ihr Ergebnis stehen im [Testprotokoll](https://github.com/canerconnect/produktdaten-und-auditberichte/actions/workflows/tests.yml).
+Neun Python-Tests und sieben Java-Prüffälle decken unter anderem doppelte Artikelnummern, ungültige Preise und den UTC-Tageswechsel ab. Nach jeder Änderung auf `main` führt GitHub Actions beide Testsuiten aus. Die einzelnen Prüfschritte und ihr Ergebnis stehen im [Testprotokoll](https://github.com/canerconnect/DatenAudit/actions/workflows/tests.yml).
 
 ## Entstehung und Lernstand
 
